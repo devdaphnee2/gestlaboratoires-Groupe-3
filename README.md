@@ -55,7 +55,7 @@ Autres éléments : Authentification des comptes (Administrateur, Responsable, E
 Installation et démarrage
 
 Cloner le dépôt :
-git clone <URL_DU_REPO>
+git clone https://github.com/devdaphnee2/gestlaboratoires-Groupe-3.git
 
 Installer les dépendances :
 npm install
